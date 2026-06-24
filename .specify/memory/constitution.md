@@ -1,0 +1,1 @@
+../work-time-tracker-specs/.specify/memory/constitution.md
