@@ -1,0 +1,30 @@
+# Java / Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle build output
+.gradle/
+build/
+
+# Editor / IDE configuration directories
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary/Backup files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Local data storage
+data/
